@@ -4,15 +4,15 @@
 
 ## 输入
 
-读取 `output/hard_filter_result.json` 中 passed 列表的达人数据（来自 `skills/data/sample_kols.json`）。
+读取 `output/hard_filter_result.json` 中 passed 列表的达人数据（来自 `data/sample_kols.json`）。
 
 ## 评分案例
 
 在评分前，先读取以下 exemplar 文件理解评分标准：
 
-- `skills/exemplars/content_quality.json` — 内容质量评分案例
-- `skills/exemplars/interaction.json` — 互动真实度评分案例
-- `skills/exemplars/commercial_fit.json` — 商业适配度评分案例
+- `exemplars/content_quality.json` — 内容质量评分案例
+- `exemplars/interaction.json` — 互动真实度评分案例
+- `exemplars/commercial_fit.json` — 商业适配度评分案例
 
 **原则：从案例中理解标准，不要机械套用文字定义。边界案例（7分vs8分）才是你需要学的东西。**
 

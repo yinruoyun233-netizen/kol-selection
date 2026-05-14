@@ -4,7 +4,7 @@
 
 ## 输入
 
-读取 `skills/data/sample_kols.json` 中的达人数据。
+读取 `data/sample_kols.json` 中的达人数据。
 
 ## 筛选标准
 
