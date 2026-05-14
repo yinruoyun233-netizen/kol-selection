@@ -1,0 +1,147 @@
+[
+  {
+    "kol_id": "kol_001",
+    "kol_name": "美食探店小王",
+    "follower_count": 230000,
+    "posts_last_7d": 4,
+    "account_type": "美食",
+    "interaction_rate": 0.035,
+    "fan_anomaly_ratio": 0.06,
+    "recent_posts": [
+      {
+        "title": "探店｜藏在巷子里的宝藏面馆",
+        "cover_desc": "4K画面，暖色调，统一片头logo",
+        "comment_sample": ["看着就想去！", "这个面馆在哪呀？", "博主拍得太有食欲了"]
+      },
+      {
+        "title": "外卖测评｜这5家我吃了3天",
+        "cover_desc": "拼图排版，多菜品对比",
+        "comment_sample": ["求链接", "第三个我也点过，确实好吃"]
+      }
+    ],
+    "cooperation_history": "无历史合作记录",
+    "commercial_history": "近6个月接了3个本地生活商单，粉丝反馈正面，商单内容与日常内容风格一致",
+    "fan_profile": {
+      "age_main": "18-25",
+      "region_main": "一线城市",
+      "spending_power": "中等"
+    },
+    "growth_trend": "近3个月月均涨粉1.2万，环比增长8%",
+    "recent_negative_events": "无",
+    "content_compliance": "未发现涉政/涉黄/医疗美容内容"
+  },
+  {
+    "kol_id": "kol_002",
+    "kol_name": "吃遍全城老李",
+    "follower_count": 89000,
+    "posts_last_7d": 1,
+    "account_type": "美食",
+    "interaction_rate": 0.022,
+    "fan_anomaly_ratio": 0.12,
+    "recent_posts": [
+      {
+        "title": "今天吃了XX",
+        "cover_desc": "手机拍摄，光线昏暗",
+        "comment_sample": ["还行"]
+      }
+    ],
+    "cooperation_history": "无",
+    "commercial_history": "无商单经验",
+    "fan_profile": {
+      "age_main": "25-35",
+      "region_main": "二线城市",
+      "spending_power": "中低"
+    },
+    "growth_trend": "近3个月粉丝基本持平",
+    "recent_negative_events": "无",
+    "content_compliance": "未发现违规内容"
+  },
+  {
+    "kol_id": "kol_003",
+    "kol_name": "精致生活家Mia",
+    "follower_count": 520000,
+    "posts_last_7d": 5,
+    "account_type": "生活",
+    "interaction_rate": 0.068,
+    "fan_anomaly_ratio": 0.18,
+    "recent_posts": [
+      {
+        "title": "必打卡的5家网红店",
+        "cover_desc": "精美拼图，统一色调",
+        "comment_sample": ["太好吃了吧", "必须去打卡", "收藏了", "绝绝子"]
+      },
+      {
+        "title": "周末brunch推荐",
+        "cover_desc": "摆盘精致，光线明亮",
+        "comment_sample": ["好美", "爱了爱了", "冲冲冲"]
+      }
+    ],
+    "cooperation_history": "历史合作中有'临时涨价'记录",
+    "commercial_history": "近3个月商单占比45%，粉丝偶有抱怨'怎么又是广告'",
+    "fan_profile": {
+      "age_main": "18-25",
+      "region_main": "一线城市",
+      "spending_power": "中高"
+    },
+    "growth_trend": "近3个月月均涨粉3万",
+    "recent_negative_events": "2个月前有粉丝质疑数据造假，未正式回应",
+    "content_compliance": "未发现违规内容"
+  },
+  {
+    "kol_id": "kol_004",
+    "kol_name": "小城美食日记",
+    "follower_count": 120000,
+    "posts_last_7d": 3,
+    "account_type": "探店",
+    "interaction_rate": 0.041,
+    "fan_anomaly_ratio": 0.05,
+    "recent_posts": [
+      {
+        "title": "这家开了20年的老店，终于来打卡了",
+        "cover_desc": "街景实拍，有烟火气，自然光",
+        "comment_sample": ["这家我也去过！红烧肉确实绝", "博主拍的比我见到的还好", "求地址"]
+      },
+      {
+        "title": "人均30吃撑的小馆子",
+        "cover_desc": "多角度菜品特写，文案信息量足",
+        "comment_sample": ["这个价位太良心了", "明天就去", "博主能不能做个周边城市合集"]
+      }
+    ],
+    "cooperation_history": "无",
+    "commercial_history": "1个本地生活商单，粉丝反应正面，'推荐得确实好'",
+    "fan_profile": {
+      "age_main": "25-35",
+      "region_main": "新一线城市",
+      "spending_power": "中等"
+    },
+    "growth_trend": "近3个月月均涨粉8000，稳定增长",
+    "recent_negative_events": "无",
+    "content_compliance": "未发现违规内容"
+  },
+  {
+    "kol_id": "kol_005",
+    "kol_name": "美妆种草Lisa",
+    "follower_count": 380000,
+    "posts_last_7d": 2,
+    "account_type": "美妆",
+    "interaction_rate": 0.028,
+    "fan_anomaly_ratio": 0.07,
+    "recent_posts": [
+      {
+        "title": "秋冬必入的5支口红",
+        "cover_desc": "产品特写，打光专业",
+        "comment_sample": ["色号求分享", "第一支太美了"]
+      }
+    ],
+    "cooperation_history": "无",
+    "commercial_history": "大量美妆商单",
+    "fan_profile": {
+      "age_main": "18-25",
+      "region_main": "一线城市",
+      "spending_power": "中高"
+    },
+    "growth_trend": "近3个月月均涨粉1.5万",
+    "recent_negative_events": "无",
+    "content_compliance": "未发现违规内容"
+  }
+]
